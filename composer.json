@@ -1,0 +1,21 @@
+{
+    "name": "sautipro/sautipro-php",
+    "description": "PHP and Laravel client for the Sauti Pro API: SMS, WhatsApp, one-time codes, scheduling and account balance.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["sms", "whatsapp", "otp", "kenya", "sautipro", "laravel"],
+    "require": {
+        "php": ">=8.1",
+        "ext-curl": "*",
+        "ext-json": "*"
+    },
+    "autoload": {
+        "psr-4": { "SautiPro\\": "src/" }
+    },
+    "extra": {
+        "laravel": {
+            "providers": ["SautiPro\\Laravel\\SautiProServiceProvider"],
+            "aliases": { "SautiPro": "SautiPro\\Laravel\\SautiPro" }
+        }
+    }
+}
